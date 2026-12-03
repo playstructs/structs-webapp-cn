@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game
 client, in Simplified Chinese. structs-webapp is a git submodule
-(`structs-webapp/`, following its `main`) and its client is built as it is: its
+(`structs-webapp/`, following its `objectives` branch: the Performance Review, the Journal and the ticker) and its client is built as it is: its
 own JavaScript, page, styles and art, with its webpack configuration as the
 starting point. What this repository adds is the Chinese overlay in
 [`zh/`](zh/README.md), applied while webpack reads webapp's sources. Nothing in
@@ -72,6 +72,18 @@ takes; guild.json's `画饼` is the one shown.
 Its name is spelled in Latin for now, on chain and in guild.json;
 `zh/identity.json` still has 画饼集团 for sign-up and the tutorial.
 
+
+## The Performance Review and the Journal
+
+The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+reads the Journal from `/data/journal/<language>/`. The page is always in
+Chinese (`zh/patches.cjs`): `zh/copy/` holds the keyed copy and
+`zh/public/data/journal/zh/` the Journal (How to Play and the Codex),
+with English wherever either lacks something. `node zh/content.cjs` checks
+both (the audit runs it too); after translating, `node zh/content.cjs --record`
+records the English they were made from, so a later change upstream is
+reported as stale.
+
 ## Sign-up and the player's key
 
 Sign-up has no recovery key section: once the player has chosen their name,
@@ -108,7 +120,7 @@ since other clients read it. GitHub Pages sends that header for every file.
 npm run update:webapp
 ```
 
-This moves the submodule to the latest `main`, installs its dependencies and
+This moves the submodule to the latest `objectives`, installs its dependencies and
 runs the audit, which lists what the update touched:
 
 | Report | Meaning | What to do |

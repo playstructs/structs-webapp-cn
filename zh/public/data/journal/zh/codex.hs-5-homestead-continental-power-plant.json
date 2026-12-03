@@ -1,0 +1,14 @@
+{
+  "id": "codex.hs-5-homestead-continental-power-plant",
+  "title": "HS-5 \"Homestead\" 大陆发电站",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "HS-5 \"Homestead\" 大陆发电站是 MG-4 野战发电机的“大表亲”，是一种规模更大、效率更高的阿尔法物质发电机。"
+    },
+    {
+      "type": "p",
+      "text": "Homestead 系列发电机通常安装在防卫稳固、正被开发为未来殖民地的世界上。不过，尽管存在海盗威胁，HS-5 有时也会被部署在边境星域，以满足格外庞大的能源需求。"
+    }
+  ]
+}

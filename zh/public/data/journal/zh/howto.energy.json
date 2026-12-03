@@ -1,0 +1,37 @@
+{
+  "id": "howto.energy",
+  "title": "能源",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-info.png",
+      "width": 108,
+      "side": "right",
+      "text": "所有构装体都需要**能源**才能运作。如果能源不足以供应你的构装体，你的部队将陷入瘫痪，直到缺口得到弥补。你可以在 HUD 左上角查看当前的**能源用量与供应**。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/guild-icon.png",
+      "width": 24,
+      "text": "每个公会都会为成员供应能源。供应量取决于供需关系及其他因素。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "玩家可以向公会反应堆注入阿尔法物质，直接提高自己的能源供应。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/generator.png",
+      "width": 24,
+      "text": "玩家还可以建造**发电机**，消耗阿尔法物质来提高能源供应。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "构装体闲置时将其**停用**，以控制能源用量。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "codex.cs-8-constellation-world-engine",
+  "title": "CS-8 \"Constellation\" 世界引擎",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "CS-8 \"Constellation\" 世界引擎是一台阿尔法物质发电机，专为满足整个行星殖民地的需求而设计。"
+    },
+    {
+      "type": "p",
+      "text": "作为目前效率最高的阿尔法物质发电机，CS-8 仍需注入更多阿尔法物质来抵消运营成本。这使 Constellation 成为海盗乃至出于政治动机的恐怖袭击的诱人目标。"
+    }
+  ]
+}

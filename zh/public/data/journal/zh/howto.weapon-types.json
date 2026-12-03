@@ -1,0 +1,39 @@
+{
+  "id": "howto.weapon-types",
+  "title": "武器类型",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "构装体的武器分为两种："
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/ballistic-weapon.png",
+      "width": 24,
+      "text": "**弹道武器**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/smart-weapon.png",
+      "width": 24,
+      "text": "**智能武器**"
+    },
+    {
+      "type": "p",
+      "text": "有些构装体拥有**防御能力**，可以化解特定类型的攻击。留意武器类型，以免犯下代价高昂的错误。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/signal-jamming-example.png",
+      "width": 128,
+      "side": "right",
+      "text": "[[示例：]]你用**智能武器**攻击敌方战列舰。敌方战列舰成功以**信号干扰**能力防御，避开了伤害。"
+    }
+  ]
+}

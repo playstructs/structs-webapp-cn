@@ -1,0 +1,30 @@
+{
+  "id": "howto.planetary-structs",
+  "title": "行星构装体",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/extractor-icon.png",
+      "width": 32,
+      "text": "**行星构装体**是提取器、精炼厂之类的永久设施，它们组成了你在某颗行星上的阿尔法基地。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cannons-icon.png",
+      "width": 32,
+      "text": "行星构装体承担着不同的**职能**，例如获取资源、加强防御或产生能源。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/beacon-icon.png",
+      "width": 32,
+      "text": "行星构装体只能部署在带有**行星信标**的格子上。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "当你的指挥舰**启程**前往别处建立新的阿尔法基地时，你的行星构装体会留在原地。"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ const EXTRA_FILES = {
 
 // Upstream's public/ is served by PHP: skip the front controller, Apache's
 // rules and anything a local upstream build left there (ours replace them).
-const SKIP = /^(index\.php|\.htaccess|data\/|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
+const SKIP = /^(index\.php|\.htaccess|data\/(?!journal\/)|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
 
 // The Chinese runtime runs first in every page's bundle.
 const ZH_RUNTIME = path.join(__dirname, 'zh/runtime/index.js');
@@ -115,6 +115,8 @@ class ZhSitePlugin {
 module.exports = (env, argv) => {
   const config = {
     guildId: GUILD_ID,
+    // The guild's words for zh/copy/, as translate.cjs fills them in zh/strings/.
+    words: (({name, tag, motto, badge}) => ({guild: name, tag, motto, badge}))(require('./zh/identity.json')),
     lcd: process.env.ZH_LCD_URL || DEFAULT_LCD,
     // Set, these override what the guild publishes.
     api: (process.env.ZH_GUILD_API || '').replace(/\/+$/, ''),

@@ -1,0 +1,48 @@
+{
+  "id": "howto.battlegrounds",
+  "title": "战场",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "每张行星地图由两个或更多**战场**组成，分别是："
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land.png",
+      "width": 24,
+      "text": "**陆地**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/water.png",
+      "width": 24,
+      "text": "**水域**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/air.png",
+      "width": 24,
+      "text": "**空中**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/space.png",
+      "width": 24,
+      "text": "**太空**"
+    },
+    {
+      "type": "p",
+      "text": "构装体能部署到哪些战场是有限制的。例如，坦克只能部署在陆地上。"
+    },
+    {
+      "type": "p",
+      "text": "构装体的进攻能力也受限于它能瞄准哪些战场。例如，防空导弹车的 RPTR 导弹只能攻击空中和太空。查看你的构装体及其能力，了解战场如何影响它们的作战能力。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battlegroundexample.png",
+      "width": 128,
+      "text": "[[示例：]]隐形轰炸机是**空中**单位，可以攻击**陆地**和**水域**上的构装体。能攻击**空中**单位的构装体会对它构成威胁。"
+    }
+  ]
+}

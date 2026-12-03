@@ -1,0 +1,37 @@
+{
+  "id": "howto.structs-basics",
+  "title": "构装体基础",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "构装体 Structs 是一款以太空为舞台的策略游戏。你将指挥构装体——一个由先进机器组成的种族——去获取银河文明的燃料：阿尔法物质。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "穿梭于一个又一个世界，建立阿尔法基地，采收阿尔法矿石。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "组建一支构装体大军，在玩家对战中保卫你的阿尔法基地，抵御突袭者。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/attacker-32.png",
+      "width": 32,
+      "text": "对敌方玩家发动突袭，盗取他们的阿尔法矿石。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "将矿石精炼成阿尔法物质，用它为你的军队提供燃料；还可以将它注入公会反应堆，推动公会发展壮大。"
+    }
+  ]
+}

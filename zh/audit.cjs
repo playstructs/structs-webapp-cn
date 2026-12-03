@@ -31,7 +31,7 @@ const filters = args.filter(arg => !arg.startsWith('--'));
 
 const keep = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'keep.json'), 'utf8')));
 
-const SCAN_SKIP = /^js\/(ts|tests|vendor)\//;
+const SCAN_SKIP = /^js\/(ts|tests|vendor|i18n\/en)\//;
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
@@ -245,6 +245,12 @@ if (!filters.length) {
       if (now !== hash) report.stale.push({file, text: `changed upstream: run zh/art/${script} again`});
     }
   }
+}
+
+// webapp's keyed copy and its Journal, translated beside the English (content.cjs).
+if (!filters.length || filters.some(filter => /i18n|journal|copy/.test(filter))) {
+  const content = require('./content.cjs').check(keep);
+  for (const name of Object.keys(content)) (report[name] ??= []).push(...content[name]);
 }
 
 if (asJson) {

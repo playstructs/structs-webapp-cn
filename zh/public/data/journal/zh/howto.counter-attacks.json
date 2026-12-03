@@ -1,0 +1,49 @@
+{
+  "id": "howto.counter-attacks",
+  "title": "反击",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "许多构装体能以**反击**回应敌人的攻击。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-indicator.png",
+      "width": 48,
+      "text": "拥有反击能力的构装体在遭到敌人瞄准时，会自动尝试**反击**。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land-30.png",
+      "width": 36,
+      "text": "反击受限于它能攻击哪些**战场**。查看构装体的能力，了解它能对哪些战场发动反击。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-block.png",
+      "width": 48,
+      "text": "护卫**无法拦截**反击造成的伤害。反击伤害总是落在触发反击的构装体身上。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-counter.png",
+      "width": 48,
+      "text": "只要力所能及，**护卫**就会代替被护卫的构装体发动反击。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/adv.-counterattack.png",
+      "width": 36,
+      "text": "有些构装体拥有特殊的反击能力，例如**强化反击**。查看每个构装体的能力，了解它们的作战能力。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-example.png",
+      "width": 128,
+      "text": "[[示例：]]敌方防空导弹车攻击了玩家拥有反击能力的隐形轰炸机。作为回应，玩家的隐形轰炸机自动发动反击，对敌方防空导弹车造成 1 点伤害。"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "howto.alpha-matter",
+  "title": "阿尔法物质",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "阿尔法物质是银河文明的燃料，为超光速航行、军队乃至整个世界提供动力。获取阿尔法物质是扩张实力和影响力的关键。未经加工的阿尔法矿石极不稳定，因此必须先精炼成稳定的阿尔法物质才能使用。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/undiscovered-ore.png",
+      "width": 36,
+      "text": "你造访的每颗行星都蕴藏着**未探明矿石**，等待你去开发。用**提取器**开采行星，即可获取这些矿石。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "开采出来的**阿尔法矿石**原矿会储存在你的阿尔法基地。阿尔法矿石容易被突袭者盗走，必须加以保护。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "矿石经**精炼厂**加工后，就成为可用的**阿尔法物质**。阿尔法物质不受突袭者威胁，无法被盗走。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "howto.fleet-structs",
+  "title": "舰队构装体",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/tank-icon.png",
+      "width": 32,
+      "text": "**舰队构装体**是坦克、战列舰之类的战斗机器，它们组成了你的舰队。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "舰队构装体可部署在**舰队格子**上。选择一个格子，即可查看哪些构装体能部署在那里。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "当你的**指挥舰**离开行星或出征突袭时，舰队会随之同行。行星构装体则留在原地。"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "howto.raids-defense",
+  "title": "突袭：防守",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "将阿尔法矿石精炼成可用的阿尔法物质是一个耗时的过程，在此期间，你必须保卫你的阿尔法基地及其矿石储备。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "在**突袭**中，敌方指挥舰会率领舰队入侵你的阿尔法基地。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "敌方玩家随时可能对你的阿尔法基地发动突袭。确保你的关键构装体**受到护卫**。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "库存中的所有**阿尔法矿石**都可能被突袭者盗走。精炼矿石，使其免遭突袭。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/shield-health.png",
+      "width": 36,
+      "text": "敌人必须**突破**你的**行星防御**，才能盗走你的矿石。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/skull-small.png",
+      "width": 32,
+      "text": "摧毁敌方指挥舰，即可**击败**突袭者，迫使他们撤退。"
+    },
+    {
+      "type": "p",
+      "text": "在突袭中，你的矿石受到**指挥舰**和**行星防御**的保护。保卫好你的指挥舰！只有在没有指挥舰驻防时，敌人才能突破你的行星防御。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "只要你的指挥舰驻防，行星防御就处于安全状态，无法被突破。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "如果你的指挥舰不在，防御就处于脆弱状态。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "如果你的指挥舰被摧毁，敌人会自动开始突破。倒计时归零时，你的矿石就会被盗走！"
+    }
+  ]
+}

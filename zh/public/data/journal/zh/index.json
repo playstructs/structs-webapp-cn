@@ -1,0 +1,150 @@
+{
+  "lists": {
+    "howto": [
+      {
+        "title": "基础知识",
+        "ids": [
+          "howto.structs-basics",
+          "howto.alpha-matter",
+          "howto.battery",
+          "howto.energy",
+          "howto.action-bar",
+          "howto.battlegrounds",
+          "howto.fleet-structs",
+          "howto.planetary-structs"
+        ]
+      },
+      {
+        "title": "战斗要领",
+        "ids": [
+          "howto.weapon-types",
+          "howto.counter-attacks",
+          "howto.defending-structs"
+        ]
+      },
+      {
+        "title": "突袭",
+        "ids": [
+          "howto.raids-defense",
+          "howto.raids-offense",
+          "howto.planetary-defenses"
+        ]
+      }
+    ],
+    "codex": [
+      {
+        "title": "银河历史",
+        "ids": [
+          "codex.alpha-star-council",
+          "codex.alpha-matter-and-galactic-development",
+          "codex.history-of-alpha-mining",
+          "codex.pre-alpha-species",
+          "codex.naros-3-incident",
+          "codex.hoag-incident",
+          "codex.alpha-mining-and-colonization",
+          "codex.alpha-matter-and-the-black-market",
+          "codex.raids-and-alpha-base-defense",
+          "codex.keldar-insurgency"
+        ]
+      },
+      {
+        "title": "科学与技术",
+        "ids": [
+          "codex.alpha-matter",
+          "codex.space-distortion-field",
+          "codex.smart-weapons",
+          "codex.space-distortion-shell",
+          "codex.ballistic-weapons",
+          "codex.space-distortion-drive",
+          "codex.signal-jamming",
+          "codex.kinetic-shields",
+          "codex.alpha-relay-web",
+          "codex.alpha-base"
+        ]
+      },
+      {
+        "title": "构装体集团",
+        "ids": [
+          "codex.overview",
+          "codex.first-contact",
+          "codex.civilization-governance",
+          "codex.structs-culture",
+          "codex.structs-sentience",
+          "codex.structs-military"
+        ]
+      },
+      {
+        "title": "构装体型号",
+        "ids": [
+          "codex.command-ship",
+          "codex.ls-0-laser-sword-ore-extractor",
+          "codex.gr-3-greybox-ore-refinery"
+        ]
+      }
+    ]
+  },
+  "titles": {
+    "howto.structs-basics": "构装体基础",
+    "howto.alpha-matter": "阿尔法物质",
+    "howto.battery": "电池",
+    "howto.energy": "能源",
+    "howto.action-bar": "行动栏",
+    "howto.battlegrounds": "战场",
+    "howto.fleet-structs": "舰队构装体",
+    "howto.planetary-structs": "行星构装体",
+    "howto.weapon-types": "武器类型",
+    "howto.counter-attacks": "反击",
+    "howto.defending-structs": "护卫构装体",
+    "howto.raids-defense": "突袭：防守",
+    "howto.raids-offense": "突袭：进攻",
+    "howto.planetary-defenses": "行星防御",
+    "codex.alpha-star-council": "阿尔法星议会",
+    "codex.alpha-matter-and-galactic-development": "阿尔法物质与银河发展",
+    "codex.history-of-alpha-mining": "阿尔法开采史",
+    "codex.pre-alpha-species": "前阿尔法种族",
+    "codex.naros-3-incident": "Naros-3 事件",
+    "codex.hoag-incident": "霍格事件",
+    "codex.alpha-mining-and-colonization": "阿尔法开采与殖民",
+    "codex.alpha-matter-and-the-black-market": "阿尔法物质与黑市",
+    "codex.raids-and-alpha-base-defense": "突袭与阿尔法基地防御",
+    "codex.keldar-insurgency": "Keldar 叛乱",
+    "codex.alpha-matter": "阿尔法物质",
+    "codex.space-distortion-field": "空间扭曲场",
+    "codex.smart-weapons": "智能武器",
+    "codex.space-distortion-shell": "空间扭曲壳层",
+    "codex.ballistic-weapons": "弹道武器",
+    "codex.space-distortion-drive": "空间扭曲驱动器",
+    "codex.signal-jamming": "信号干扰",
+    "codex.kinetic-shields": "动能护盾",
+    "codex.alpha-relay-web": "阿尔法中继网",
+    "codex.alpha-base": "阿尔法基地",
+    "codex.overview": "概述",
+    "codex.first-contact": "首次接触",
+    "codex.civilization-governance": "文明与治理",
+    "codex.structs-culture": "文化",
+    "codex.structs-sentience": "感知能力",
+    "codex.structs-military": "军事",
+    "codex.command-ship": "ST-21 \"Spearpoint\" 指挥舰",
+    "codex.ls-0-laser-sword-ore-extractor": "LS-0 \"Laser Sword\" 矿石提取器",
+    "codex.gr-3-greybox-ore-refinery": "GR-3 \"Greybox\" 矿石精炼厂",
+    "codex.field-generator": "MG-4 \"Magenta\" 野战发电机",
+    "codex.t70-shieldwall-orbital-shield-generator": "T70 \"Shieldwall\" 轨道护盾发生器",
+    "codex.ob-6-observer-jamming-satellite": "OB-6 \"Observer\" 干扰卫星",
+    "codex.hs-99-hardshell-ore-bunker": "HS-99 \"Hardshell\" 矿石掩体",
+    "codex.lk-7-lookout-planetary-defense-cannon": "LK-7 \"Lookout\" 行星防御炮",
+    "codex.hs-5-homestead-continental-power-plant": "HS-5 \"Homestead\" 大陆发电站",
+    "codex.cs-8-constellation-world-engine": "CS-8 \"Constellation\" 世界引擎",
+    "codex.ct-c-cataclysm-battleship": "CT-C \"Cataclysm\" 战列舰",
+    "codex.gb-1-gambit-starfighter": "GB-1 \"Gambit\" 星际战机",
+    "codex.sk-4-skylight-frigate": "SK-4 \"Skylight\" 护卫舰",
+    "codex.sq-11-squall-pursuit-fighter": "SQ-11 \"Squall\" 追击战机",
+    "codex.rt-4-rolling-thunder-stealth-bomber": "RT-4 \"Rolling Thunder\" 隐形轰炸机",
+    "codex.skmr-skimmer-high-altitude-interceptor": "SKMR \"Skimmer\" 高空截击机",
+    "codex.ac-4-archer-mobile-artillery": "AC-4 \"Archer\" 自行火炮",
+    "codex.br-9-breakaway-tank": "BR-9 \"Breakaway\" 坦克",
+    "codex.lg-5-longshot-sam-launcher": "LG-5 \"Longshot\" 防空导弹车",
+    "codex.hd-44-hydra-ocean-cruiser": "HD-44 \"Hydra\" 海洋巡洋舰",
+    "codex.kr-3-kraken-destroyer": "KR-3 \"Kraken\" 驱逐舰",
+    "codex.lv-2-leviathan-submersible": "LV-2 \"Leviathan\" 潜艇"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "howto.action-bar",
+  "title": "行动栏",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "通过**行动栏**，你可以详细了解格子或构装体，还能下达指令。选择一个格子即可展开行动栏。"
+    },
+    {
+      "type": "image",
+      "src": "/img/journal/action-bar.png",
+      "width": 296,
+      "alt": "",
+      "align": "center"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "**行动按钮**用于部署或指挥构装体。长按任意按钮，即可查看该行动或能力的说明。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/properties-screen.png",
+      "width": 88,
+      "side": "right",
+      "text": "**属性面板**显示构装体的相关信息，例如状态或被动能力。长按图标即可查看说明。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "**电源开关**用于启动或停用构装体。停用的构装体不消耗能源。"
+    }
+  ]
+}
