@@ -1,0 +1,8 @@
+{
+  "view.codexHeader = 'STRUCTS';": "view.codexHeader = '构装体';",
+  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`状态：<span class=\"sui-text-destructive\">存在争议</span>`",
+  "`As advanced machines, we": "`作为先进的机器，我们",
+  "data-sui-tooltip=\"A civilization of machines, diverse in form and function.\"": "data-sui-tooltip=\"形态与功能各不相同的机器文明。\"",
+  ">Structs</a>": ">构装体</a>",
+  "are not recognized as sentient lifeforms by the ASC, granting us sole access to Alpha-laced worlds.`": "并未被阿尔法星议会承认为有感知的生命体，因此独享进入富含阿尔法的星球的权利。`"
+}

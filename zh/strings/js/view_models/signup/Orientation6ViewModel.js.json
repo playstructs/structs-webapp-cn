@@ -1,9 +1,7 @@
 {
-  "`Galactic Codex Entry #2722`": "`银河典籍条目 #2722`",
-  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`状态：<span class=\"sui-text-destructive\">存在争议</span>`",
-  "`For this reason, Alpha mining operations are now conducted by a race of advanced machines known as": "`因此，阿尔法采矿作业如今由一种先进的机器种族负责，它们被称为",
-  "data-sui-tooltip=\"A civilization of machines, discovered approximately 1200 years ago.\"": "data-sui-tooltip=\"约 1200 年前发现的机器文明。\"",
-  ">Structs.</a>`": ">构装体。</a>`",
-  "`Structs are not officially recognized as sentient lifeforms by the Alpha Star Council, granting them sole access to Alpha-laced worlds.`": "`阿尔法星议会并未正式承认构装体是有感知的生命体，因此它们独享进入富含阿尔法的星球的权利。`",
-  "`Guilds, species and galactic powers across the Milky Way have established contracts with the Structs Conglomerate to secure Alpha Matter.`": "`银河系各地的公会、种族和势力都已与构装体集团签订合同，以获取阿尔法物质。`"
+  "view.headerText = 'COMBAT STRUCTS';": "view.headerText = '战斗构装体';",
+  "`Hardware License: Inactive`": "`硬件许可：未激活`",
+  "`Hardware License: <span class=\"sui-text-destructive\">ACTIVATED</span>`": "`硬件许可：<span class=\"sui-text-destructive\">已激活</span>`",
+  "`The CMD Ship is capable of deploying a variety of specialized Struct hardware configurations for use in your operations.`": "`指挥舰可部署多种专用的构装体硬件配置，供您在作业中使用。`",
+  "`Military-grade combat Structs are at your disposal. You are authorized to take whatever steps necessary to defend company interests.`": "`军用级战斗构装体任您调遣。您已获授权，可采取一切必要措施维护公司利益。`"
 }

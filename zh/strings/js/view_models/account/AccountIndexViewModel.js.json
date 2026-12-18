@@ -8,7 +8,11 @@
   "<span class=\"sui-text-header\">Devices</span>": "<span class=\"sui-text-header\">设备</span>",
   "\">${addressCount} Devices Active</div>": "\">${addressCount} 台设备使用中</div>",
   "<span class=\"sui-text-header\">Combat Tutorial</span>": "<span class=\"sui-text-header\">战斗教程</span>",
+  "<span class=\"sui-text-header\">Recovery Key</span>": "<span class=\"sui-text-header\">恢复密钥</span>",
+  ">Privacy Policy</a>": ">隐私</a>",
+  ">Terms of Service</a>": ">条款</a>",
   "$keep": [
-    "PID #"
+    "PID #",
+    "Account"
   ]
 }

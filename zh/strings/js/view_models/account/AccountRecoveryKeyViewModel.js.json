@@ -1,0 +1,8 @@
+{
+  "The key below belongs to this device, not to your account, and can only recover your account with this device's permissions.": "下方的密钥属于本设备，而不属于你的账号，用它找回账号后只有本设备的权限。",
+  "Your account's Recovery Key is still the 12 words created when you signed up.": "你账号的恢复密钥仍是注册时生成的那 12 个单词。",
+  "If you logged in here with your Recovery Key, that is the one to keep safe.": "如果你是用恢复密钥在这里登录的，需要妥善保管的是那一组。",
+  "'Recovery Key'": "'恢复密钥'",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>请抄下 12 个单词的恢复密钥并妥善保管。退出登录或清除浏览器缓存后，你需要用它找回账号。</div>",
+  ">Learn More About Recovery Keys</a>": ">进一步了解恢复密钥</a>"
+}

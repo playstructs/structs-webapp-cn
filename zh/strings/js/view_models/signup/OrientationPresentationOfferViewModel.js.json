@@ -1,0 +1,7 @@
+{
+  "'SN.Corporation'": "'@GUILD@'",
+  "src=\"/img/logo-snc.gif\"": "src=\"@BADGE@\"",
+  "alt=\"SNC logo\"": "alt=\"@GUILD@标志\"",
+  ">WE KNOW BETTER.</h2>": ">@MOTTO@</h2>",
+  "`The Employee Assimilation Committee has prepared an optional video presentation on the proud history of SN.CORP. Would you like to view it?`": "`员工同化委员会准备了一段可自愿观看的宣讲视频，介绍@GUILD@的光荣历史。您要观看吗？`"
+}
