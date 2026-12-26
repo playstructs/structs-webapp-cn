@@ -122,6 +122,10 @@ reads the contest from its address. At any other unknown address it goes to
 the game. Another host must serve `404.html` the same way for those links to
 work.
 
+The pages' link preview tags, `robots.txt` and `sitemap.xml` name the site by
+its full address. webapp takes the host from each request; a static build
+takes it from `zh/page.cjs`, so a change of domain is a change there.
+
 ## Updating structs-webapp
 
 ```bash

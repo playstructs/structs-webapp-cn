@@ -126,6 +126,25 @@ is in `runtime/terms.json`; this page is for everything else and agrees with it.
 | Galactic Codex | 银河典籍 |
 | Hoag (System) / Trydor | 霍格（星系）/ 特里多 |
 | Play Structs | 开始游戏 |
+| Extract Ore (step, objective) | 开采矿石 |
+| Extraction Menu / Refinement Menu | 开采菜单 / 精炼菜单 |
+| Extraction / Refinement process | 开采流程 / 精炼流程 |
+| Ore deposit | 矿脉 |
+| Locate Ore | 定位矿石 |
+| Mining Laser | 采矿激光 |
+| Clean Room | 洁净室 |
+| Containment Grid | 约束力场 |
+| Chemical Bath | 化学浴 |
+| Purify / Stabilize (Ore) | 提纯 / 稳定 |
+| Daily Reset | 每日重置 |
+| Idle (Extractor, Refinery) | 闲置 |
+| On hold | 暂停 |
+| Check back tomorrow, Return tomorrow | 请明天再来 |
+| Employee Record | 员工档案 |
+| Attendance Violation | 考勤违规 |
+| Vacation Time | 年假 |
+| Employee Monitoring Committee | 员工监察委员会 |
+| Free Open Beta | 免费公测 |
 
 Struct names are in `runtime/terms.json` (指挥舰, 战列舰, 星际战机, 护卫舰, …).
 护卫 is also the word for a struct defending another; 防守方 is the player whose

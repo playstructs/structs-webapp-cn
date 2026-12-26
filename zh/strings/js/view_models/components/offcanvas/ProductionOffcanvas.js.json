@@ -1,0 +1,10 @@
+{
+  "<span class=\"sui-text-label\">Time remaining: ${": "<span class=\"sui-text-label\">剩余时间：${",
+  "data-sui-tooltip=\"${tip} Daily Reset (${ProductionOffcanvas.formatResetHour(production)}).\"": "data-sui-tooltip=\"每日重置（${ProductionOffcanvas.formatResetHour(production)}）${tip}。\"",
+  "'Equipment on Cooldown'": "'设备冷却中'",
+  "'Struct will become available after'": "'之后构装体恢复可用'",
+  "'On hold: under raid'": "'暂停：遭受突袭'",
+  "'On hold: no Ore'": "'暂停：没有矿石'",
+  "'Step must be completed before'": "'之前须完成此步骤'",
+  "`This ${this.menu.title} cannot be used`": "`此${this.menu.title}无法使用`"
+}

@@ -1,0 +1,19 @@
+{
+  "title: 'Extractor',": "title: '提取器',",
+  "action: 'Extract Ore',": "action: '开采矿石',",
+  "idle: 'The Extractor was idle for too long. Progress was reset.',": "idle: '提取器闲置过久，进度已重置。',",
+  "noOre: 'No Ore left on this planet',": "noOre: '这颗行星上已没有矿石',",
+  "{name: 'Locate Ore', start: 'Start Scan', working: 'Scanning...', done: 'Ore Located'},": "{name: '定位矿石', start: '开始扫描', working: '扫描中……', done: '矿石已定位'},",
+  "{name: 'Mining Laser', start: 'Activate Laser', working: 'Cutting...', done: 'Path Cleared'},": "{name: '采矿激光', start: '启动激光', working: '切割中……', done: '通道已打通'},",
+  "{name: 'Extract Ore', start: 'Extract', working: 'Extracting...', done: 'Ore Extracted'},": "{name: '开采矿石', start: '开采', working: '开采中……', done: '矿石已开采'},",
+  "title: 'Refinery',": "title: '精炼厂',",
+  "action: 'Refine Ore',": "action: '精炼矿石',",
+  "idle: 'The Refinery was idle for too long. Progress was reset.',": "idle: '精炼厂闲置过久，进度已重置。',",
+  "noOre: 'No Ore to refine',": "noOre: '没有可精炼的矿石',",
+  "{name: 'Prep Clean Room', start: 'Prepare', working: 'Prepping...', done: 'Clean Room Ready'},": "{name: '准备洁净室', start: '准备', working: '准备中……', done: '洁净室就绪'},",
+  "{name: 'Engage Containment Grid', start: 'Engage', working: 'Engaging...', done: 'Grid Engaged'},": "{name: '启动约束力场', start: '启动', working: '启动中……', done: '力场已启动'},",
+  "{name: 'Load Ore', start: 'Load', working: 'Loading...', done: 'Ore Loaded'},": "{name: '装载矿石', start: '装载', working: '装载中……', done: '矿石已装载'},",
+  "{name: 'Mix Chemical Bath', start: 'Mix', working: 'Mixing...', done: 'Bath Mixed'},": "{name: '调配化学浴', start: '调配', working: '调配中……', done: '化学浴已调配'},",
+  "{name: 'Purify Ore', start: 'Purify', working: 'Purifying...', done: 'Ore Purified'},": "{name: '提纯矿石', start: '提纯', working: '提纯中……', done: '矿石已提纯'},",
+  "{name: 'Stabilize Ore', start: 'Stabilize', working: 'Stabilizing...', done: 'Ore Stabilized'},": "{name: '稳定矿石', start: '稳定', working: '稳定中……', done: '矿石已稳定'},"
+}

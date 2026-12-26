@@ -3,6 +3,7 @@
     "Unsent intent expired",
     "Transaction expired without execution",
     "Transaction rejected:",
-    "Unsent intent is expired or unsupported"
+    "Unsent intent is expired or unsupported",
+    "Unsent intent predates this release"
   ]
 }

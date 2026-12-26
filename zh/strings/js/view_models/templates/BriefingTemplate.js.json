@@ -9,6 +9,9 @@
     "Tank",
     "Frigate",
     "Pursuit Fighter",
-    "Mobile Artillery"
+    "Mobile Artillery",
+    "Battleship",
+    "Stealth Bomber",
+    "High Altitude Interceptor"
   ]
 }

@@ -15,11 +15,8 @@
   "`${dataset.undiscoveredOre} Ore remains to be mined.`": "`尚有 ${dataset.undiscoveredOre} 矿石待开采。`",
   "`<div>${dataset.estTime} Est. time remaining.</div>`": "`<div>预计剩余时间：${dataset.estTime}</div>`",
   "'Extractor Active'": "'提取器运行中'",
-  "<div>${oreExtracting} Ore extracting.</div>": "<div>正在提取 ${oreExtracting} 矿石。</div>",
   "'Ore Ready'": "'矿石就绪'",
-  "`${dataset.oreReady} Ore remains to be refined.`": "`尚有 ${dataset.oreReady} 矿石待精炼。`",
   "'Refinery Active'": "'精炼厂运行中'",
-  "<div>${oreRefining} Ore refining.</div>": "<div>正在精炼 ${oreRefining} 矿石。</div>",
   "'Power Generation'": "'发电量'",
   "Alpha Matter: ${grams}<br>": "阿尔法物质：${grams}<br>",
   "Power Generation: ${watts}": "发电量：${watts}",
@@ -63,6 +60,15 @@
   "? `${watts(headroom)} available.`": "? `剩余 ${watts(headroom)}。`",
   ": `${watts(-headroom)} over.`;": ": `超出 ${watts(-headroom)}。`;",
   "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>能源用量 ${watts(load)} / ${watts(capacity)}。${balance}`;",
+  "<div>Extraction step in progress.</div>": "<div>开采步骤进行中。</div>",
+  "`${dataset.oreReady} Ore is ready to be Refined.`": "`有 ${dataset.oreReady} 矿石可供精炼。`",
+  "<div>Refinement step in progress.</div>": "<div>精炼步骤进行中。</div>",
+  "'Extraction Menu'": "'开采菜单'",
+  "`Extract Alpha Ore from the planet.`": "`从行星上开采阿尔法矿石。`",
+  "'Refinement Menu'": "'精炼菜单'",
+  "`Refines Ore into Alpha Matter.`": "`将矿石精炼成阿尔法物质。`",
+  "'Cooldown'": "'冷却'",
+  "`Equipment is on cooldown. Return tomorrow.`": "`设备正在冷却。请明天再来。`",
   "$keep": [
     "kW"
   ]

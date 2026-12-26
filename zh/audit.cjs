@@ -31,7 +31,8 @@ const filters = args.filter(arg => !arg.startsWith('--'));
 
 const keep = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'keep.json'), 'utf8')));
 
-const SCAN_SKIP = /^js\/(ts|tests|vendor|i18n\/en)\//;
+// templates/crawler/ is robots.txt and the sitemap: no page text.
+const SCAN_SKIP = /^(js\/(ts|tests|vendor|i18n\/en)|templates\/crawler)\//;
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {

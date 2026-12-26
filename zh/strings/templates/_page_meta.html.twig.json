@@ -1,0 +1,6 @@
+{
+  "content=\"The Structs logo over a pixel-art planet surface in space\"": "content=\"太空中一颗像素风行星的地表，上方是构装体的标志\"",
+  "$keep": [
+    "{% set origin = 'https://' ~ app.request.httpHost %}"
+  ]
+}

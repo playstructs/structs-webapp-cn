@@ -1,11 +1,16 @@
 {
-  "{% block title %}Structs{% endblock %}": "{% block title %}构装体 Structs{% endblock %}",
   "href=\"javascript:void(0)\">Structs</a>": "href=\"javascript:void(0)\">构装体</a>",
   "alt=\"Structs logo with animated progress bar\"": "alt=\"带进度条动画的构装体标志\"",
   "<h1>Loading Assets</h1>": "<h1>资源载入中</h1>",
+  "{% block title %}Play Structs: Free Open Beta of the 5X Space Strategy Game{% endblock %}": "{% block title %}畅玩构装体 Structs：5X 太空策略游戏免费公测{% endblock %}",
+  "title: 'Play Structs: Free Open Beta',": "title: '畅玩构装体 Structs：免费公测',",
+  "description: 'Mine Alpha Matter, raid your rivals, and form guilds with friends. No publisher can shut it down. Free open beta.',": "description: '开采阿尔法物质，突袭对手，与好友组建公会。没有任何发行商能让它停服。免费公测进行中。',",
   "$keep": [
     "{% extends 'base.html.twig' %}",
     "{% block body %}",
-    "{% endblock %}"
+    "{% endblock %}",
+    "{% block meta %}",
+    "{{ include('_page_meta.html.twig', {",
+    "}, with_context = false) }}"
   ]
 }

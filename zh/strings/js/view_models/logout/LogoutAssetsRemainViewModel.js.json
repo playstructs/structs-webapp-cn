@@ -1,0 +1,5 @@
+{
+  "view.messageHeaderText = 'IMPORTANT';": "view.messageHeaderText = '重要提示';",
+  "Some assets held by this device may not be swept to your Player Account.": "这台设备保存的部分资源可能无法转入你的玩家账号。",
+  ", you could lose access to them. Transfer them first to keep them.": "，你可能再也无法使用这些资源。请先把它们发送出去，以免丢失。"
+}

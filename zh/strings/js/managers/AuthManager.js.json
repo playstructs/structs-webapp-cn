@@ -1,5 +1,6 @@
 {
   "$keep": [
-    "Auth"
+    "Auth",
+    "Some balances would stay at the revoked address"
   ]
 }

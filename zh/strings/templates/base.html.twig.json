@@ -4,6 +4,7 @@
   "$keep": [
     "{% block body %}{% endblock %}",
     "{% block javascripts %}",
-    "{% endblock %}"
+    "{% endblock %}",
+    "{% block meta %}{% endblock %}"
   ]
 }
